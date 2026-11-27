@@ -8,3 +8,27 @@ footer{border-top:1px solid var(--rule);padding:30px var(--space);display:flex;a
 @media(max-width:660px){.topinner{height:64px}.top nav{display:none}.brand b{font-size:2.05rem}.brand svg{width:30px}.headcta{padding:8px 14px;font-size:.82rem}.hero{display:flex;flex-direction:column}.heroText{align-self:stretch;padding:35px var(--space) 32px}.hero h1{font-size:clamp(3.7rem,12.6vw,5.25rem);line-height:1.02;margin:16px 0}.heroText>p{font-size:.95rem;max-width:35ch}.hero .solid{margin-top:18px}.heroImage{height:clamp(235px,63vw,370px)}.imgBar{left:18px;right:15px;bottom:15px}.slideBtns button{width:40px;height:40px}.titleline{display:block;margin:14px 0 23px}.titleline>p{max-width:none;margin-top:12px}.cards,.materials,.brief{grid-template-columns:1fr}.cards{gap:25px}.pic{aspect-ratio:1.55}.materialPhoto{min-height:0;aspect-ratio:1.45}.materialText{padding:36px var(--space)}.materialText h2 br{display:none}.brief{gap:26px}.section{padding:52px var(--space)}footer{flex-wrap:wrap;gap:14px}footer>span{order:3;flex-basis:100%}.detailText{padding:20px}.eyebrow{font-size:.74rem}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
+.planStory {
+  display: grid;
+  grid-template-columns: minmax(190px, .9fr) 1fr;
+  gap: clamp(16px, 3vw, 32px);
+  align-items: center;
+}
+.planStory figure { margin: 0; }
+.planStory img { height: auto; border: 1px solid var(--rule); }
+.planStory figcaption { margin-top: 6px; font-size: .8rem; color: #586052; }
+.planStory h3 { font-size: 1.7rem; line-height: 1.18; margin-bottom: 10px; }
+.planStory p { font-size: .95rem; line-height: 1.55; }
+.formPair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.formPair > div { min-width: 0; }
+.formPair label { display: block; margin-bottom: 6px; }
+.roomSize { margin: 0 0 6px; padding: 13px 15px 8px; border: 1px solid var(--rule); min-width: 0; }
+.roomSize legend { font-weight: 700; font-size: .9rem; padding: 0 5px; }
+.roomSize label { font-weight: 500; }
+.roomSize input { width: 100%; padding: 10px; background: #fffdf8; border: 1px solid #b9bcae; font: inherit; color: inherit; }
+@media (max-width: 620px) {
+  .planStory { grid-template-columns: 1fr; }
+  .planStory img { max-height: 178px; object-fit: contain; background: #f0f2e8; }
+  .formPair { gap: 9px; }
+}
+

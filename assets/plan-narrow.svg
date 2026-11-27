@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 328 240">
+  <defs><pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#d9ddcf"/></pattern></defs>
+  <rect width="328" height="240" fill="#f0f2e8"/><rect width="328" height="240" fill="url(#grid)"/>
+  <style>.wall{fill:none;stroke:#45533e;stroke-width:4}.cab{fill:#d3d8c5;stroke:#78856b;stroke-width:1.3}.focus{fill:#9cb38f;stroke:#4c6542;stroke-width:1.5}.sink,.burner,.seat{fill:#f0f2e8;stroke:#69765e;stroke-width:1.5}.window{stroke:#f8faf2;stroke-width:3}.lead,.walk,.door{fill:none;stroke:#66775d;stroke-width:1.3}.walk{stroke-dasharray:4 2}text{fill:#34452d;font:13px Arial,sans-serif}</style>
+<path class="wall" d="M103 212V28H224V212H158 M126 212H103"/>
+<path class="cab" d="M105 30H145V209H105Z M105 74H145 M105 110H145 M105 145H145 M105 178H145"/>
+<path class="focus" d="M106 31H144V73H106Z"/>
+<rect x="111" y="82" width="27" height="19" rx="4" class="sink"/>
+<g class="burner"><circle cx="117" cy="155" r="5"/><circle cx="133" cy="168" r="5"/></g>
+<path class="door" d="M158 212v-32a32 32 0 0 0-32 32"/>
+<path class="window" d="M158 28h48"/>
+<path class="lead" d="M126 50H65V83"/><text x="64" y="98" text-anchor="middle">ПММ</text>
+<path class="walk" d="M177 170v-66m-4 5 4-5 4 5"/>
+</svg>
