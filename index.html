@@ -1,77 +1,36 @@
 <!doctype html>
 <html lang="ru"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f4ec">
-<title>Слой — студия кухонь</title><meta name="description" content="Три интерьерные концепции кухни. Изучите материалы, выберите планировку и соберите свой проект в студии «Слой».">
-<meta property="og:title" content="Слой — студия кухонь"><meta property="og:description" content="Дерево, камень и цвет. Коллекция интерьеров и подбор кухни под ваш дом."><meta property="og:type" content="website">
-<meta property="og:image" content="https://damirsaxapo.github.io/sloy-kitchens/assets/hero.webp">
-<link rel="icon" href="icon.svg"><link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="style.css?v=2"><script defer src="app.js?v=2"></script>
-</head><body>
-<a href="#main" class="skip">К содержанию</a>
-<header class="top"><div class="topinner">
-<a class="brand" href="#main" aria-label="Слой, на главную"><svg viewBox="0 0 42 38" aria-hidden="true"><path d="m2 12 19-9 19 9-19 9zM2 19l19 9 19-9M2 26l19 9 19-9"/></svg><b>слой</b></a>
-<nav aria-label="Основное меню"><a href="#catalog">Планировки</a><a href="#materials">Материалы</a><a href="#project">Свой проект</a></nav>
-<a class="headcta" href="#catalog">Подобрать кухню</a></div></header>
-<main id="main">
-<section class="hero">
-<div class="heroText"><div class="eyebrow"><i></i> Студия кухонь</div><h1>Кухни, <br>в которых<br><em>живут.</em></h1>
-<p>Тёплое дерево, тактильный камень и место для всего, что происходит дома.</p><a class="solid" href="#catalog">Подобрать по планировке</a></div>
-<div class="heroImage"><img id="scene" src="assets/hero.webp" alt="Интерьер современной кухни с лаконичной мебелью" fetchpriority="high"><div class="imgBar"><span id="sceneTitle" aria-live="polite">Интерьеры студии</span><div class="slideBtns"><button type="button" id="prev" aria-label="Предыдущий интерьер">‹</button><button type="button" id="next" aria-label="Следующий интерьер">›</button></div></div></div>
-</section>
-<section id="catalog" class="section">
-  <div class="eyebrow"><i></i> Планировки</div>
-  <div class="titleline"><h2>Какая у вас <em>кухня?</em></h2><p>Выберите похожее помещение.<br>Внутри — интерьер, план сверху и детали решения.</p></div>
-  <div class="cards">
-    <button class="card" data-model="0">
-      <div class="pic"><img src="assets/narrow.webp" alt="Длинная рабочая поверхность вдоль стены узкой кухни" loading="lazy"><span>Разобрать проект</span></div>
-      <div class="cardName"><h3>Узкая кухня</h3><span aria-hidden="true">+</span></div>
-      <p>Тёплый шпон · Свободный проход</p>
-    </button>
-    <button class="card" data-model="1">
-      <div class="pic"><img src="assets/corner.webp" alt="Светлая кухня с двумя рядами шкафов, сходящимися в углу" loading="lazy"><span>Разобрать проект</span></div>
-      <div class="cardName"><h3>Угловая кухня</h3><span aria-hidden="true">+</span></div>
-      <p>Светлый минерал · Кофейный уголок</p>
-    </button>
-    <button class="card" data-model="2">
-      <div class="pic"><img src="assets/graphite.webp" alt="Тёмный остров с местами для сидения со стороны гостиной" loading="lazy"><span>Разобрать проект</span></div>
-      <div class="cardName"><h3>Кухня-гостиная</h3><span aria-hidden="true">+</span></div>
-      <p>Глубокий тон · Остров на две стороны</p>
-    </button>
-  </div>
-</section>
-<section id="materials" class="materials"><div class="materialPhoto"><img id="materialImg" src="assets/oak.webp" alt="Интерьер в выбранной палитре" loading="lazy"></div>
-<div class="materialText"><div class="eyebrow"><i></i> Палитра студии</div><h2>Начните<br>с <em>материала</em></h2><p>Выберите фактуру фасадов и посмотрите, какой интерьер с ней сочетается.</p>
-<div class="swatches" role="group" aria-label="Выберите палитру"><button data-swatch="0" aria-label="Шпон дуба" aria-pressed="true"><i></i></button><button data-swatch="1" aria-label="Известняк" aria-pressed="false"><i></i></button><button data-swatch="2" aria-label="Графит" aria-pressed="false"><i></i></button></div><strong id="materialName" aria-live="polite">Шпон дуба</strong><p id="materialDesc">Медовый оттенок и открытый рисунок волокон.</p></div></section>
-<section id="project" class="section brief">
-  <div><div class="eyebrow"><i></i> Ваш проект</div><h2>По вашим<br><em>размерам</em></h2>
-    <p>Укажите размеры помещения и пожелания. Сохраните задание, чтобы обсудить его с дизайнером.</p>
-  </div>
-  <form id="brief">
-    <label for="concept">Проект за основу</label>
-    <select id="concept"><option value="">Свой вариант</option><option value="0">Узкая кухня · Тёплый шпон</option><option value="1">Угловая кухня · Светлый минерал</option><option value="2">Кухня-гостиная · Глубокий тон</option></select>
-    <div class="formPair">
-      <div><label for="layout">Планировка</label><select id="layout"><option>Прямая</option><option>Угловая</option><option>С островом</option><option>П-образная</option></select></div>
-      <div><label for="palette">Палитра фасадов</label><select id="palette"><option>Шпон дуба</option><option>Известняк</option><option>Графит</option></select></div>
-    </div>
-    <fieldset class="roomSize"><legend>Размеры помещения</legend><div class="formPair">
-      <div><label for="length">Длина, см</label><input id="length" type="number" inputmode="decimal" min="1" step="any" placeholder="Например, 360"></div>
-      <div><label for="width">Ширина, см</label><input id="width" type="number" inputmode="decimal" min="1" step="any" placeholder="Например, 240"></div>
-    </div></fieldset>
-    <label for="wishes">Что важно учесть?</label><textarea id="wishes" rows="2" maxlength="1600" placeholder="Например, хочу сохранить место у окна для стола"></textarea>
-    <button class="solid" type="submit">Сохранить задание</button><div class="feedback" role="status"></div>
-  </form>
-</section>
-</main><footer><a class="footerBrand" href="#main">слой</a><span>Демонстрационный проект кухонной студии</span><a href="#main">Наверх ↑</a></footer>
-<dialog id="details" aria-labelledby="detailTitle">
-  <div class="dialogBody">
-    <button class="close" aria-label="Закрыть">×</button>
-    <img id="detailImg" alt="">
-    <div class="detailText">
-      <div class="eyebrow" id="detailCategory"></div><h2 id="detailTitle"></h2>
-      <div class="planStory"><figure><img id="detailPlan" alt=""><figcaption>Концептуальный план · вид сверху</figcaption></figure>
-        <div><h3 id="decision"></h3><p id="detailDesc"></p></div>
-      </div>
-      <dl id="spec"></dl><button class="solid" id="useModel">Хочу такую под свои размеры</button>
-    </div>
-  </div>
-</dialog>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Слой — Студия кухонь</title><meta name="description" content="Кухни на заказ. Выберите планировку, рассмотрите материалы и соберите задание под свои размеры.">
+<meta name="theme-color" content="#f7f5ef"><link rel="canonical" href="https://damirsaxapo.github.io/sloy-kitchens/">
+<meta property="og:title" content="Слой — Студия кухонь"><meta property="og:description" content="Кухни на заказ. Выберите планировку, рассмотрите материалы и соберите задание под свои размеры.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://damirsaxapo.github.io/sloy-kitchens/"><meta property="og:image" content="https://damirsaxapo.github.io/sloy-kitchens/assets/hero.webp">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="style.css?v=3"><link rel="stylesheet" href="pages.css?v=3">
+<script defer src="app.js?v=3"></script>
+</head><body class="kitchen" data-page="index">
+<a class="skip" href="#main">К содержанию</a>
+<header class="top"><div class="topinner"><a aria-label="Слой, на главную" class="brand" href="./"><svg aria-hidden="true" viewbox="0 0 42 38"><path d="m2 12 19-9 19 9-19 9zM2 19l19 9 19-9M2 26l19 9 19-9"></path></svg><b>слой</b></a>
+<nav class="desktopNav" aria-label="Основное меню"><a href="projects.html">Проекты</a>
+<a href="materials.html">Материалы</a>
+<a href="guide.html">До замера</a></nav>
+<div class="navActions"><a class="headcta" href="brief.html">Свой проект</a>
+<details class="mobileMenu"><summary aria-label="Меню сайта"><i></i><i></i><i></i></summary>
+<nav aria-label="Мобильное меню"><a href="./">Главная</a><a href="projects.html">Проекты</a>
+<a href="materials.html">Материалы</a>
+<a href="guide.html">До замера</a><a href="brief.html">Свой проект</a></nav></details></div>
+</div></header>
+<main id="main"><section class="hero">
+<div class="heroText"><div class="eyebrow"><i></i> Студия кухонь</div><h1>Кухни, <br/>в которых<br/><em>живут.</em></h1>
+<p>Тёплое дерево, тактильный камень и место для всего, что происходит дома.</p><a class="solid" href="projects.html">Подобрать по планировке</a></div>
+<div class="heroImage"><img alt="Интерьер современной кухни с лаконичной мебелью" fetchpriority="high" id="scene" src="assets/hero.webp"/><div class="imgBar"><span aria-live="polite" id="sceneTitle">Интерьеры студии</span><div class="slideBtns"><button aria-label="Предыдущий интерьер" id="prev" type="button">‹</button><button aria-label="Следующий интерьер" id="next" type="button">›</button></div></div></div>
+</section><section class="block"><div class="sectionTop"><div><p class="rubric">Интерьеры студии</p><h2>Три характера <em>кухни</em></h2></div><a class="lineLink" href="projects.html">Сравнить планировки</a></div><div class="cards"><a class="card" href="narrow-kitchen.html"><div class="pic"><img src="assets/narrow.webp" alt="Длинная дубовая кухня с одним рабочим рядом. Свет от окна доходит до входа, а свободная стена оставляет место для движения." loading="lazy"><span>Открыть проект</span></div>
+        <div class="cardName"><h3>Тёплый шпон</h3></div><p>Узкая кухня · Посудомойка в конце ряда</p></a><a class="card" href="corner-kitchen.html"><div class="pic"><img src="assets/corner.webp" alt="Два крыла светлой кухни сходятся у кофейной станции. У окна удобно мыть посуду, на длинной столешнице — готовить вдвоём." loading="lazy"><span>Открыть проект</span></div>
+        <div class="cardName"><h3>Светлый минерал</h3></div><p>Угловая кухня · Глубокий угол для кофе</p></a><a class="card" href="island-kitchen.html"><div class="pic"><img src="assets/graphite.webp" alt="Графитовые фасады и цельный остров собирают кухню в открытой гостиной. Здесь можно готовить и одновременно разговаривать с гостями." loading="lazy"><span>Открыть проект</span></div>
+        <div class="cardName"><h3>Глубокий тон</h3></div><p>Кухня-гостиная · Один остров, две стороны</p></a></div></section><section class="band"><figure><img src="assets/surfaces.webp" alt="Образцы дуба, светлого камня и тёмной отделки" loading="lazy"></figure>
+    <div><p class="rubric">Библиотека материалов</p><h2>Дерево, камень <em>и цвет</em></h2><p>Посмотрите, как ведут себя текстуры при разном свете. Сохраните выбранную палитру в задании для дизайнера.</p><a class="solid" href="materials.html">Открыть материалы</a></div></section><section class="band"><figure><img src="assets/measure.webp" alt="Эскиз кухни на рабочем столе дизайнера" loading="lazy"></figure>
+    <div><p class="rubric">До замера</p><h2>Что взять <em>на встречу</em></h2><p>План комнаты, расположение розеток и список техники помогают обсудить реальную кухню уже при первом разговоре.</p><a class="solid" href="guide.html">Читать памятку</a></div></section></main>
+<footer class="siteFooter"><div><a class="footMark" href="./">Слой</a><p>Студия кухонь · Демонстрационный проект</p></div>
+<nav aria-label="Разделы сайта"><a href="projects.html">Проекты</a>
+<a href="materials.html">Материалы</a>
+<a href="guide.html">До замера</a><a href="brief.html">Свой проект</a></nav></footer>
 </body></html>

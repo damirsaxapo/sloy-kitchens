@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Заявка на оценку ремонта — ШОВ</title><meta name="description" content="Добавьте описание и два фото изделия, чтобы скачать готовую заявку для мастера.">
+<meta name="theme-color" content="#191b18"><link rel="canonical" href="https://damirsaxapo.github.io/sloy-kitchens/shov-metal/request.html">
+<meta property="og:title" content="Заявка на оценку ремонта — ШОВ"><meta property="og:description" content="Добавьте описание и два фото изделия, чтобы скачать готовую заявку для мастера.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://damirsaxapo.github.io/sloy-kitchens/shov-metal/request.html"><meta property="og:image" content="https://damirsaxapo.github.io/sloy-kitchens/shov-metal/assets/phone.webp">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="style.css?v=3"><link rel="stylesheet" href="pages.css?v=3">
+<script defer src="assets/jszip.min.js"></script><script defer src="app.js?v=3"></script>
+</head><body class="metal" data-page="request">
+<a class="skip" href="#main">К содержанию</a>
+<header class=""><div class="top"><a aria-label="Шов, на главную" class="brand" href="./"><svg aria-hidden="true" viewbox="0 0 42 38"><path d="M1 30 12 7h8L9 30zm12 0L24 7h8L21 30zm12 0L36 7h6L31 30z"></path></svg>ШОВ</a>
+<nav class="desktopNav" aria-label="Основное меню"><a href="services.html">Услуги</a>
+<a href="cases.html">Примеры работ</a>
+<a href="photo-guide.html">Памятка</a></nav>
+<div class="navActions"><a class="headCta" href="request.html">Оценить по фото</a>
+<details class="mobileMenu"><summary aria-label="Меню сайта"><i></i><i></i><i></i></summary>
+<nav aria-label="Мобильное меню"><a href="./">Главная</a><a href="services.html">Услуги</a>
+<a href="cases.html">Примеры работ</a>
+<a href="photo-guide.html">Памятка</a><a href="request.html">Оценить по фото</a></nav></details></div>
+</div></header>
+<main id="main"><nav class="crumb" aria-label="Путь по сайту"><a href="./">Главная</a></nav><section class="request block formPage" id="request"><div><p class="rubric">Заявка мастеру</p><h1>Оценка по фото</h1>
+<p class="intro">Приложите общий вид и место поломки. На вашем устройстве будет собран архив, который удобно переслать мастеру.</p>
+<figure><img src="assets/phone.webp" alt="Общий и детальный снимок на камеру телефона" loading="lazy"></figure><a class="lineLink" href="photo-guide.html">Какие фотографии подготовить</a></div><form id="form">
+<div class="photoInputs">
+<div class="photoField"><label for="overview">Изделие целиком</label><div class="photoBox"><img alt="Выбранное фото изделия" hidden="" id="overviewPreview"/><span aria-hidden="true">+</span><input accept="image/jpeg,image/png,image/webp" aria-describedby="photoHelp" id="overview" required="" type="file"/></div><small id="overviewName">Добавить фото</small></div>
+<div class="photoField"><label for="damage">Место поломки</label><div class="photoBox"><img alt="Выбранное фото повреждения" hidden="" id="damagePreview"/><span aria-hidden="true">+</span><input accept="image/jpeg,image/png,image/webp" aria-describedby="photoHelp" id="damage" required="" type="file"/></div><small id="damageName">Добавить фото</small></div>
+</div>
+<p id="photoHelp">JPG, PNG или WebP. Каждый снимок — до 20 МБ.</p>
+<label for="item">Изделие</label><input id="item" maxlength="160" placeholder="Например, рама стола" required=""/>
+<label for="issue">Что должно снова работать?</label><textarea id="issue" maxlength="1800" placeholder="Например, хочу, чтобы стол снова стоял ровно" required="" rows="3"></textarea>
+<label for="type">Вид работ</label><select id="type"><option>Сварка соединений</option><option>Восстановление деталей</option><option>Финишная обработка</option><option selected="">Нужна оценка мастера</option></select>
+<div class="requestActions"><button class="primary" id="savePhotos" type="submit">Скачать заявку с фото</button><button class="textBtn" id="saveText" type="button">Только описание (.txt)</button></div>
+<button class="share" hidden="" id="share" type="button">Поделиться заявкой</button>
+<span class="feedback" role="status"></span>
+</form></section></main>
+<footer class="siteFooter"><div><a class="footMark" href="./">ШОВ</a><p>Мастерская металлоремонта · Демонстрационный проект</p></div>
+<nav aria-label="Разделы сайта"><a href="services.html">Услуги</a>
+<a href="cases.html">Примеры работ</a>
+<a href="photo-guide.html">Памятка</a><a href="request.html">Оценить по фото</a></nav></footer>
+</body></html>
