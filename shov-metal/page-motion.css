@@ -1,0 +1,20 @@
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-group(root) {
+  animation-duration: 180ms;
+}
+
+::view-transition-group(work-photo) {
+  animation-duration: 440ms;
+  animation-timing-function: cubic-bezier(.22, .76, .25, 1);
+  overflow: clip;
+}
+
+::view-transition-old(work-photo),
+::view-transition-new(work-photo) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

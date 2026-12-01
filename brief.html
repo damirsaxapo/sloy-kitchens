@@ -1,16 +1,17 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="ru"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Задание на проект кухни — Слой</title><meta name="description" content="Сохраните проект, палитру, размеры помещения и пожелания для дизайнера.">
-<meta name="theme-color" content="#f7f5ef"><link rel="canonical" href="https://damirsaxapo.github.io/sloy-kitchens/brief.html">
-<meta property="og:title" content="Задание на проект кухни — Слой"><meta property="og:description" content="Сохраните проект, палитру, размеры помещения и пожелания для дизайнера.">
-<meta property="og:type" content="website"><meta property="og:url" content="https://damirsaxapo.github.io/sloy-kitchens/brief.html"><meta property="og:image" content="https://damirsaxapo.github.io/sloy-kitchens/assets/measure.webp">
-<link rel="icon" href="icon.svg"><link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="style.css?v=3"><link rel="stylesheet" href="pages.css?v=3">
-<script defer src="app.js?v=3"></script>
-</head><body class="kitchen" data-page="brief">
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Задание на проект кухни — Слой</title><meta content="Сохраните проект, палитру, размеры помещения и пожелания для дизайнера." name="description"/>
+<meta content="#f7f5ef" name="theme-color"/><link href="https://damirsaxapo.github.io/sloy-kitchens/brief.html" rel="canonical"/>
+<meta content="Задание на проект кухни — Слой" property="og:title"/><meta content="Сохраните проект, палитру, размеры помещения и пожелания для дизайнера." property="og:description"/>
+<meta content="website" property="og:type"/><meta content="https://damirsaxapo.github.io/sloy-kitchens/brief.html" property="og:url"/><meta content="https://damirsaxapo.github.io/sloy-kitchens/assets/measure.webp" property="og:image"/>
+<link href="icon.svg" rel="icon"/><link href="assets/fonts.css" rel="stylesheet"/><link href="style.css?v=4" rel="stylesheet"/><link href="pages.css?v=4" rel="stylesheet"/>
+<script defer="" src="app.js?v=4"></script>
+<link href="atelier.css?v=4" rel="stylesheet"/><link href="page-motion.css?v=4" media="(prefers-reduced-motion: no-preference)" rel="stylesheet"/><script defer src="page-motion.js?v=4"></script></head><body class="kitchen" data-page="brief">
 <a class="skip" href="#main">К содержанию</a>
-<header class="top"><div class="topinner"><a aria-label="Слой, на главную" class="brand" href="./"><svg aria-hidden="true" viewbox="0 0 42 38"><path d="m2 12 19-9 19 9-19 9zM2 19l19 9 19-9M2 26l19 9 19-9"></path></svg><b>слой</b></a>
-<nav class="desktopNav" aria-label="Основное меню"><a href="projects.html">Проекты</a>
+<header class="top"><div class="topinner"><a aria-label="Слой, на главную" class="brand" href="./"><svg aria-hidden="true" viewbox="0 0 42 38"><path d="m2 12 19-9 19 9-19 9zM2 19l19 9 19-9M2 26l19 9 19-9"></path></svg><b>слой</b><span aria-hidden="true" class="brandPoint"></span></a>
+<nav aria-label="Основное меню" class="desktopNav"><a href="projects.html">Проекты</a>
 <a href="materials.html">Материалы</a>
 <a href="guide.html">До замера</a></nav>
 <div class="navActions"><a class="headcta" href="brief.html">Свой проект</a>
@@ -19,9 +20,9 @@
 <a href="materials.html">Материалы</a>
 <a href="guide.html">До замера</a><a href="brief.html">Свой проект</a></nav></details></div>
 </div></header>
-<main id="main"><nav class="crumb" aria-label="Путь по сайту"><a href="./">Главная</a></nav><section id="project" class="brief block formPage"><div><p class="rubric">Задание дизайнеру</p><h1>Кухня по вашим <em>размерам</em></h1>
+<main id="main"><nav aria-label="Путь по сайту" class="crumb"><a href="./">Главная</a></nav><section class="brief block formPage" id="project"><div><p class="rubric">Задание дизайнеру</p><h1>Кухня по вашим <em>размерам</em></h1>
 <p>Выберите основу и добавьте подробности. Сохранённый файл удобно взять на замер или отправить дизайнеру.</p>
-<figure><img src="assets/measure.webp" alt="Рабочий эскиз на столе дизайнера" loading="lazy"></figure><a class="lineLink" href="guide.html">Как подготовить размеры</a></div><form id="brief">
+<figure class="draftPreview"><img alt="Рабочий эскиз на столе дизайнера" id="draftImage" loading="lazy" src="assets/measure.webp"/><figcaption><strong id="draftTitle">Свой проект</strong><span id="draftSummary"></span></figcaption></figure><a class="lineLink" href="guide.html">Как подготовить размеры</a></div><form id="brief">
 <label for="concept">Проект за основу</label>
 <select id="concept"><option value="">Свой вариант</option><option value="0">Узкая кухня · Тёплый шпон</option><option value="1">Угловая кухня · Светлый минерал</option><option value="2">Кухня-гостиная · Глубокий тон</option></select>
 <div class="formPair">
@@ -33,9 +34,9 @@
 <div><label for="width">Ширина, см</label><input id="width" inputmode="decimal" min="1" placeholder="Например, 240" step="any" type="number"/></div>
 </div></fieldset>
 <label for="wishes">Что важно учесть?</label><textarea id="wishes" maxlength="1600" placeholder="Например, хочу сохранить место у окна для стола" rows="2"></textarea>
-<button class="solid" type="submit">Сохранить задание</button><div class="feedback" role="status"></div>
+<button class="solid" type="submit">Сохранить задание</button><small class="formNote">Файл .txt с размерами, палитрой и пожеланиями</small><div class="feedback" role="status"></div>
 </form></section></main>
-<footer class="siteFooter"><div><a class="footMark" href="./">Слой</a><p>Студия кухонь · Демонстрационный проект</p></div>
+<footer class="siteFooter"><div><a class="footMark" href="./">слой.</a><p>Студия кухонь · Демонстрационный проект</p></div>
 <nav aria-label="Разделы сайта"><a href="projects.html">Проекты</a>
 <a href="materials.html">Материалы</a>
 <a href="guide.html">До замера</a><a href="brief.html">Свой проект</a></nav></footer>
