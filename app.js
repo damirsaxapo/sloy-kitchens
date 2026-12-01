@@ -29,19 +29,35 @@ const models = [
 if (pageName === 'materials') {
   const buttons = [...document.querySelectorAll('[data-tone]')];
   const panels = [...document.querySelectorAll('[data-panel]')];
+  const linkedPalette = () => panels.find(panel => '#' + panel.id === location.hash);
   function chooseTone(index) {
     for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.tone === index));
     for (const panel of panels) panel.hidden = panel.dataset.panel !== index;
   }
   buttons.forEach(button => button.onclick = event => {
     chooseTone(button.dataset.tone);
+    const active = panels.find(panel => panel.dataset.panel === button.dataset.tone);
+    if (linkedPalette()) history.replaceState(history.state, '', '#' + active.id);
     if (event.detail === 0 || reducedMotion.matches) return;
-    const image = panels.find(panel => panel.dataset.panel === button.dataset.tone).querySelector('figure');
+    const image = active.querySelector('figure');
     image.getAnimations().forEach(motion => motion.cancel());
     image.animate([{clipPath:'inset(0 5% 0 0)',opacity:.65},{clipPath:'inset(0)',opacity:1}],
       {duration:280,easing:'cubic-bezier(.23,1,.32,1)'});
   });
-  chooseTone('0');
+  document.querySelectorAll('.materialPin').forEach(pin => pin.addEventListener('click', event => {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const panel = get(pin.hash.slice(1));
+    chooseTone(panel.dataset.panel);
+    panel.focus({preventScroll:true});
+  }));
+  window.addEventListener('hashchange', () => {
+    const panel = linkedPalette();
+    if (!panel || !panel.hidden) return;
+    chooseTone(panel.dataset.panel);
+    panel.focus({preventScroll:true});
+    panel.scrollIntoView();
+  });
+  chooseTone(linkedPalette()?.dataset.panel ?? '0');
 }
 
 if (pageName === 'brief') {

@@ -125,6 +125,46 @@
 .kitchen .samplePair i { width: 68px; height: 33px; }
 .kitchen .tonePanel > div { padding: clamp(25px,4vw,66px); }
 .kitchen .tonePanel > div h2 { font-size: clamp(2rem,3.4vw,4rem); }
+
+.materialPin {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #fffaf0;
+  text-decoration: none;
+  transform: translateY(-50%);
+}
+.materialPin.pinOak { left: 13%; top: 24%; }
+.materialPin.pinStone { right: 8%; top: 39%; flex-direction: row-reverse; }
+.materialPin.pinGraphite { left: 17%; top: 78%; }
+.materialPin::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  box-sizing: border-box;
+  border: 2px solid #fffaf0;
+  border-radius: 50%;
+  background: #394434;
+  box-shadow: 0 0 0 1px #343b32;
+}
+.materialPin::after {
+  content: '';
+  order: 1;
+  width: clamp(12px,2.4vw,39px);
+  border-top: 1px solid #fffaf0;
+  box-shadow: 0 1px 0 #343b32;
+}
+.materialPin span {
+  order: 2;
+  padding: 5px 9px;
+  background: #30382e;
+  color: #fffaf0;
+  font: 600 12px/1.3 Manrope,Arial,sans-serif;
+}
+.materialPin:is(:hover,:focus-visible) span { color: #30382e; background: #fffaf0; }
+.materialPin:focus-visible { outline: 2px solid #fffaf0; outline-offset: 3px; }
+.tonePanel[id]:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 .kitchen .brief.formPage form { background: #e9e7dc; padding: clamp(18px,3vw,48px); border-top: 3px solid #61593e; }
 .kitchen .brief.formPage { padding-top: 20px; }
 .formNote { font-size: .82rem; color: #555a4d; }
